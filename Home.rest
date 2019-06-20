@@ -19,7 +19,7 @@ yum list java*
 
 yum install -y java-1.8.0-openjdk-headless.x86_64
 
-Install Maven 
+Install Maven (MDM)
 *****************
 
 wget http://mirror.bit.edu.cn/apache/maven/maven-3/3.6.1/binaries/apache-maven-3.6.1-bin.tar.gz
@@ -30,8 +30,57 @@ Add the bin directory of the created directory apache-maven-3.6.1 to the PATH en
 Add following statement in the file - .bashrc, and then source .bashrc to enable it work.
 export PATH=/opt/apache-maven-3.6.1/bin:$PATH
 
-Install MySQL 
+Install MySQL (MDM)
 *****************
+
+See url: https://www.cnblogs.com/javabg/p/9951852.html
+
+start mysql service : ./mysqld_safe --user=mysql &
+
+
+
+Install Redis (MDM)
+*****************
+
+please refer to this url: https://sharadchhetri.com/2014/10/04/install-redis-server-centos-7-rhel-7/
+
+yum install redis
+
+systemctl status redis.service
+
+redis-cli ping
+
+Install minio (MDM)
+*****************
+
+See url: http://www.senra.me/install-minio-another-aws-s3-like-opensource-implementation/
+
+Install nodejs
+*****************
+
+Pls refer to the official website
+
+Install Nginx
+*****************
+
+See url: http://nginx.org/en/linux_packages.html#RHEL-CentOS
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
