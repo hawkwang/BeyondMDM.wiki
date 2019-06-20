@@ -2,16 +2,41 @@ BeyondMDM
 ============
 
 
-概述
+Introduction
 --------
 
-数智大脑，是团队研发
+A simple MDM system
 
-安装
+
+Installation
 --------
 
-安装JDK
-==============
+
+Install JDK
+*****************
+
 yum list java*
+
 yum install -y java-1.8.0-openjdk-headless.x86_64
+
+Install Maven 
+*****************
+
+wget http://mirror.bit.edu.cn/apache/maven/maven-3/3.6.1/binaries/apache-maven-3.6.1-bin.tar.gz
+
+tar xzvf apache-maven-3.6.1-bin.tar.gz
+
+Add the bin directory of the created directory apache-maven-3.6.1 to the PATH environment variable
+Add following statement in the file - .bashrc, and then source .bashrc to enable it work.
+export PATH=/opt/apache-maven-3.6.1/bin:$PATH
+
+Install MySQL 
+*****************
+
+
+
+
+
+
+
 
