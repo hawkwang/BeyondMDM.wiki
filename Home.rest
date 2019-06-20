@@ -65,6 +65,58 @@ Install Nginx
 
 See url: http://nginx.org/en/linux_packages.html#RHEL-CentOS
 
+Install SDKMAN
+*****************
+
+See url: https://sdkman.io/install
+
+Install SDKMAN
+*****************
+
+See url： https://gradle.org/install/
+
+Install SymmetriDS (Already modified to generate more Restful API for MDM usage)
+***********************
+
+Compile from source code:
+
+- cd symmetric-assemble
+
+- ./gradlew develop
+
+- the result is located in the folder: symmetric-server\src\main\deploy
+
+
+Install Minio
+**************
+
+- wget https://dl.minio.io/server/minio/release/linux-amd64/minio
+- chmod +x minio
+- mv minio /usr/local/bin
+- mkdir -p /home/minio/data
+- minio server /home/minio/data 
+
+we will get following results:
+
+  ::
+
+    Endpoint:  http://192.168.56.210:9000  http://10.0.2.15:9000  http://127.0.0.1:9000      
+    AccessKey: 9XK5HJWUP3SR81G3LA7Y 
+    SecretKey: cGIw4Tef7+nrwh3vWMb+ZskqoFT2nmJck0y7WN4o 
+    
+    Browser Access:
+       http://192.168.56.210:9000  http://10.0.2.15:9000  http://127.0.0.1:9000      
+    
+    Command-line Access: https://docs.min.io/docs/minio-client-quickstart-guide
+       $ mc config host add myminio http://192.168.56.210:9000 9XK5HJWUP3SR81G3LA7Y cGIw4Tef7+nrwh3vWMb+ZskqoFT2nmJck0y7WN4o
+    
+    Object API (Amazon S3 compatible):
+       Go:         https://docs.min.io/docs/golang-client-quickstart-guide
+       Java:       https://docs.min.io/docs/java-client-quickstart-guide
+       Python:     https://docs.min.io/docs/python-client-quickstart-guide
+       JavaScript: https://docs.min.io/docs/javascript-client-quickstart-guide
+       .NET:       https://docs.min.io/docs/dotnet-client-quickstart-guide
+
 
 
 
